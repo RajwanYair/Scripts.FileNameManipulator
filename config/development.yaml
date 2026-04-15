@@ -1,0 +1,19 @@
+application:
+  name: "Universal Project"
+  version: "1.0.0"
+  environment: development
+network:
+  timeout: 10
+  max_retries: 1
+  proxy:
+    enabled: false
+    url: ""
+    auth: ""
+logging:
+  level: DEBUG
+  file: "dev.log"
+  format: "%(asctime)s [%(levelname)s] %(message)s"
+security:
+  user_space: true
+  privilege_escalation: none
+  audit_enabled: false

@@ -1,0 +1,19 @@
+application:
+  name: "Universal Project"
+  version: "1.0.0"
+  environment: production
+network:
+  timeout: 30
+  max_retries: 3
+  proxy:
+    enabled: ${PROXY_ENABLED:false}
+    url: ${PROXY_URL:}
+    auth: ${PROXY_AUTH:}
+logging:
+  level: ${LOG_LEVEL:INFO}
+  file: ${LOG_FILE:/var/log/app.log}
+  format: "%(asctime)s [%(levelname)s] %(message)s"
+security:
+  user_space: true
+  privilege_escalation: selective
+  audit_enabled: true

@@ -1,0 +1,114 @@
+# ============================================================================
+# FILENAME MANIPULATOR - Python Dependencies
+# ============================================================================
+# 
+# INSTALLATION PHILOSOPHY:
+# - Use system packages (apt) for stable, core dependencies
+# - Use pip only for packages not available via apt or requiring specific versions
+#
+# RECOMMENDED INSTALLATION ORDER:
+# 1. Install system packages first: 
+#    sudo apt install python3-yaml python3-requests python3-jinja2 python3-cryptography \
+#                     python3-psutil python3-matplotlib python3-pandas python3-numpy \
+#                     python3-pytest python3-flask
+# 2. Then install pip packages: pip3 install -r requirements.txt --user
+#
+# For complete system package documentation, see: docs/SYSTEM_PACKAGES.md
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# Core Application Dependencies
+# ----------------------------------------------------------------------------
+
+# Progress bars and CLI utilities (not available via apt)
+tqdm>=4.65.0
+
+# Secure credential storage (check if python3-keyring available via apt first)
+keyring>=24.0.0
+
+# ----------------------------------------------------------------------------
+# Web and API Framework
+# ----------------------------------------------------------------------------
+
+# Modern FastAPI framework (not in standard apt repos)
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+
+# Async file operations
+aiofiles>=23.0.0
+
+# ----------------------------------------------------------------------------
+# Security and Authentication
+# ----------------------------------------------------------------------------
+
+# JWT tokens (not available via apt)
+python-jose[cryptography]>=3.3.0
+
+# Password hashing (not available via apt)
+passlib[bcrypt]>=1.7.4
+
+# ----------------------------------------------------------------------------
+# Testing Extensions
+# ----------------------------------------------------------------------------
+
+# Test coverage (may be available as python3-coverage on some systems)
+coverage>=7.2.0
+
+# Async testing support
+pytest-asyncio>=0.21.0
+
+# ----------------------------------------------------------------------------
+# Code Quality Tools
+# ----------------------------------------------------------------------------
+
+# Code formatting
+black>=23.0.0
+
+# Code linting
+flake8>=6.0.0
+
+# Security scanning
+bandit>=1.7.0
+
+# ----------------------------------------------------------------------------
+# Export and Reporting
+# ----------------------------------------------------------------------------
+
+# Excel file support
+openpyxl>=3.1.0
+
+# PDF generation
+reportlab>=4.0.0
+
+# Interactive charts
+plotly>=5.15.0
+
+# ----------------------------------------------------------------------------
+# Development and Build Tools
+# ----------------------------------------------------------------------------
+
+# Package building
+setuptools>=68.0.0
+wheel>=0.40.0
+build>=0.10.0
+
+# ============================================================================
+# SYSTEM PACKAGES (Install via apt instead of pip)
+# ============================================================================
+# 
+# The following packages should be installed via apt-get (or equivalent):
+#
+# sudo apt-get install -y \
+#     python3-yaml \          # PyYAML - YAML configuration support
+#     python3-requests \      # requests - HTTP client library
+#     python3-jinja2 \        # Jinja2 - Template engine
+#     python3-cryptography \  # cryptography - Cryptographic operations
+#     python3-psutil \        # psutil - System monitoring
+#     python3-matplotlib \    # matplotlib - Data visualization
+#     python3-pandas \        # pandas - Data analysis
+#     python3-numpy \         # numpy - Numerical computing
+#     python3-pytest \        # pytest - Testing framework
+#     python3-flask           # Flask - Web framework (if not using FastAPI)
+#
+# If these are installed via apt, DO NOT install them via pip.
+# ============================================================================

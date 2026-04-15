@@ -1,0 +1,319 @@
+# Universal Project Enhancement Framework v10.0.0
+# Enhanced Configuration with Environment Variable Support
+# Syntax: ${ENV_VAR:default_value}
+
+application:
+  name: "Advanced Filename Manipulator"
+  version: "2.0.0"
+  environment: "${ENVIRONMENT:production}"
+  description: "Enterprise-grade filename manipulation and batch processing system"
+  author: "Universal Framework"
+  license: "MIT"
+
+# Logging Configuration with Enhanced Features
+logging:
+  level: "${LOG_LEVEL:INFO}"
+  file: "${LOG_FILE:logs/filename_manipulator.log}"
+  format: "${LOG_FORMAT:%(asctime)s [%(levelname)s] %(name)s: %(message)s}"
+  rotation: true
+  max_size: "${LOG_MAX_SIZE:10MB}"
+  backup_count: ${LOG_BACKUP_COUNT:5}
+  console_output: true
+  structured_logging: true
+  log_to_file: true
+  audit_logging: true
+
+# Security Configuration
+security:
+  user_space: true
+  privilege_escalation: "none"
+  audit_enabled: ${SECURITY_AUDIT:true}
+  encryption_enabled: ${SECURITY_ENCRYPTION:true}
+  credential_storage_enabled: true
+  enterprise_mode: ${ENTERPRISE_MODE:false}
+  input_validation: "strict"
+  path_traversal_protection: true
+  file_access_restrictions: true
+  secure_temp_files: true
+# Performance Configuration
+performance:
+  cache_size: ${CACHE_SIZE:1000}
+  max_workers: ${MAX_WORKERS:4}
+  batch_size: ${BATCH_SIZE:100}
+  async_enabled: ${ASYNC_ENABLED:true}
+  memory_threshold: "${MEMORY_THRESHOLD:1GB}"
+  gc_enabled: true
+  profiling_enabled: ${PROFILING_ENABLED:false}
+  optimization_level: "balanced"
+
+# Monitoring and Analytics
+monitoring:
+  metrics_enabled: ${MONITORING_ENABLED:true}
+  health_checks: true
+  analytics_enabled: ${ANALYTICS_ENABLED:true}
+  dashboard_enabled: true
+  real_time_monitoring: true
+  alert_thresholds:
+    cpu_usage: ${ALERT_CPU:80}
+    memory_usage: ${ALERT_MEMORY:90}
+    disk_usage: ${ALERT_DISK:95}
+    error_rate: ${ALERT_ERROR_RATE:5}
+  metrics_retention_days: ${METRICS_RETENTION:30}
+  database_path: "${METRICS_DB:data/monitoring/metrics.db}"
+
+# API Configuration
+api:
+  enabled: ${API_ENABLED:true}
+  host: "${API_HOST:localhost}"
+  port: ${API_PORT:8000}
+  cors_enabled: true
+  rate_limiting: true
+  api_key_required: ${API_KEY_REQUIRED:false}
+  openapi_enabled: true
+  docs_enabled: true
+  websocket_enabled: true
+
+# Web Interface Configuration
+web:
+  enabled: ${WEB_ENABLED:true}
+  host: "${WEB_HOST:localhost}"
+  port: ${WEB_PORT:8080}
+  static_files: "web/static"
+  templates: "web/templates"
+  theme: "${WEB_THEME:default}"
+  real_time_updates: true
+  dashboard_refresh_rate: ${DASHBOARD_REFRESH:5}
+
+# Database Configuration
+database:
+  type: "${DB_TYPE:sqlite}"
+  connection_string: "${DB_CONNECTION:data/app.db}"
+  pool_size: ${DB_POOL_SIZE:5}
+  connection_timeout: ${DB_TIMEOUT:30}
+  auto_migrate: true
+  backup_enabled: ${DB_BACKUP:true}
+
+# Enhanced Notification Configuration
+notifications:
+  enabled: ${NOTIFICATIONS_ENABLED:true}
+  channels:
+    email:
+      enabled: ${EMAIL_ENABLED:false}
+      smtp_server: "${SMTP_SERVER:}"
+      smtp_port: ${SMTP_PORT:587}
+      username: "${SMTP_USER:}"
+      use_tls: true
+      from_address: "${SMTP_FROM:}"
+    webhook:
+      enabled: ${WEBHOOK_ENABLED:false}
+      url: "${WEBHOOK_URL:}"
+      headers: {}
+      retry_attempts: 3
+    slack:
+      enabled: ${SLACK_ENABLED:false}
+      webhook_url: "${SLACK_WEBHOOK:}"
+      channel: "${SLACK_CHANNEL:#general}"
+  alert_cooldown: ${ALERT_COOLDOWN:300}
+  template_path: "src/notifications/templates"
+
+# Export and Output Configuration
+output:
+  formats:
+    - json
+    - csv
+    - html
+    - xlsx
+    - pdf
+  default_format: "${OUTPUT_FORMAT:json}"
+  templates_path: "src/output/templates"
+  export_path: "${EXPORT_PATH:data/exports}"
+  compression_enabled: ${OUTPUT_COMPRESSION:false}
+  custom_branding: ${CUSTOM_BRANDING:false}
+
+# File Processing Configuration (Original Features Enhanced)
+processing:
+  default_operation: "analyze"
+  supported_extensions:
+    - ".txt"
+    - ".log" 
+    - ".csv"
+    - ".json"
+    - ".xml"
+    - ".md"
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".gif"
+    - ".bmp"
+    - ".tiff"
+    - ".webp"
+    - ".mp4"
+    - ".avi"
+    - ".mkv"
+    - ".mov"
+    - ".wmv"
+    - ".flv"
+    - ".webm"
+    - ".pdf"
+    - ".doc"
+    - ".docx"
+    - ".rtf"
+    - ".odt"
+    - ".zip"
+    - ".rar"
+    - ".7z"
+    - ".tar"
+    - ".gz"
+    - ".bz2"
+    - ".cbr"
+    - ".cbz"
+    - ".cb7"
+    - ".cbt"
+  exclude_patterns:
+    - ".*"
+    - "__pycache__"
+    - "*.tmp"
+    - "*.bak"
+  max_file_size: "${MAX_FILE_SIZE:100MB}"
+  parallel_processing: ${PARALLEL_PROCESSING:true}
+  backup_before_modify: ${BACKUP_BEFORE_MODIFY:true}
+  
+  # Original filename manipulator settings preserved
+  dry_run: false
+  verbose: true
+  backup_originals: true
+  backup_directory: "_originals"
+  normalize_extensions: true
+  sanitize_filenames: true
+  translate_filenames: false
+  process_series: true
+  extract_metadata: true
+  
+  extension_mapping:
+    .jpeg: .jpg
+    .tiff: .tif
+    .mpeg: .mpg
+    .m4v: .mp4
+    .mp3: .mp3
+    .flac: .flac
+    .wav: .wav
+    
+  illegal_chars: '[<>:"/\\|?*]'
+  noise_patterns:
+    - '\[.*?\]'
+    - '\(.*?\)'
+    - '_+'
+    - '-+'
+    - '\s+'
+    - '\.+'
+    
+  series_patterns:
+    - '(.+?)\s*[vV]ol\.?\s*(\d+)'
+    - '(.+?)\s*[sS]eason\s*(\d+)'
+    - '(.+?)\s*[pP]art\s*(\d+)'
+    - '(.+?)\s*[eE]pisode\s*(\d+)'
+    - '(.+?)\s*[cC]hapter\s*(\d+)'
+    - '(.+?)\s*(\d+)'
+    
+  file_type_settings:
+    images:
+      extensions: ['.jpg', '.jpeg', '.png', '.gif', '.bmp', '.tiff', '.webp']
+      extract_metadata: true
+      organize_by_date: false
+      resize_large_images: false
+    videos:
+      extensions: ['.mp4', '.avi', '.mkv', '.mov', '.wmv', '.flv', '.webm']
+      extract_metadata: true
+      organize_by_date: false
+      compress_large_files: false
+    documents:
+      extensions: ['.pdf', '.doc', '.docx', '.txt', '.rtf', '.odt']
+      extract_metadata: true
+      organize_by_type: true
+      ocr_scanned_docs: false
+    archives:
+      extensions: ['.zip', '.rar', '.7z', '.tar', '.gz', '.bz2']
+      extract_contents: false
+      verify_integrity: true
+      remove_after_extraction: false
+    comics:
+      extensions: ['.cbr', '.cbz', '.cb7', '.cbt']
+      convert_to_pdf: false
+      extract_metadata: true
+      organize_by_series: true
+
+# Translation settings (Original Feature Enhanced)
+translation:
+  enabled: false
+  target_language: en
+  preserve_original: true
+  translation_service: auto
+
+# Integration Configuration
+integrations:
+  external_apis:
+    timeout: ${API_TIMEOUT:30}
+    retry_attempts: ${API_RETRIES:3}
+    rate_limit: ${API_RATE_LIMIT:100}
+  plugins:
+    enabled: ${PLUGINS_ENABLED:true}
+    path: "plugins"
+    auto_discover: true
+  webhooks:
+    enabled: ${WEBHOOKS_ENABLED:false}
+    endpoint: "${WEBHOOK_ENDPOINT:/webhooks}"
+    secret: "${WEBHOOK_SECRET:}"
+
+# Development Configuration
+development:
+  debug_mode: ${DEBUG_MODE:false}
+  hot_reload: ${HOT_RELOAD:false}
+  development_server: ${DEV_SERVER:false}
+  test_data_enabled: ${TEST_DATA:false}
+  profiling_enabled: ${PROFILING:false}
+
+# Backup and Recovery
+backup:
+  enabled: ${BACKUP_ENABLED:true}
+  schedule: "${BACKUP_SCHEDULE:daily}"
+  retention_days: ${BACKUP_RETENTION:7}
+  compression: true
+  path: "${BACKUP_PATH:data/backups}"
+  verify_integrity: true
+
+# Cross-Platform Settings
+platform:
+  temp_directory: "${TEMP_DIR:}"
+  config_directory: "${CONFIG_DIR:}"
+  data_directory: "${DATA_DIR:data}"
+  cache_directory: "${CACHE_DIR:}"
+  unicode_support: true
+  long_path_support: true
+    method: POST
+    headers:
+      Content-Type: "application/json"
+    timeout: 30
+    verify_ssl: true
+    
+  slack:
+    enabled: false
+    webhook_url: ${SLACK_WEBHOOK_URL}
+    channel: "#general"
+    username: "Filename Manipulator"
+    icon_emoji: ":file_folder:"
+
+# Performance and resource management
+performance:
+  cache_enabled: true
+  cache_directory: "cache"
+  temp_directory: "temp"
+  memory_limit_mb: 1024
+  cleanup_on_exit: true
+  batch_size: 1000
+
+# Security settings
+security:
+  restrict_directories: []
+  max_directory_depth: 10
+  file_size_limit_mb: 1024
+  validate_filenames: true

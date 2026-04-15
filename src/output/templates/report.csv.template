@@ -1,0 +1,12 @@
+# CSV Template Configuration
+# This file defines the structure for CSV output
+# Modify as needed for custom CSV formatting
+
+[headers]
+stats = Metric,Value
+files = Original Path,New Path,Status,Processing Notes
+
+[formatting]
+date_format = %Y-%m-%d %H:%M:%S
+number_format = .2f
+boolean_format = Yes,No
