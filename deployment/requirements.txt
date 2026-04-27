@@ -31,8 +31,8 @@ keyring>=24.0.0
 # ----------------------------------------------------------------------------
 
 # Modern FastAPI framework (not in standard apt repos)
-fastapi>=0.100.0
-uvicorn[standard]>=0.22.0
+fastapi>=0.136.1
+uvicorn[standard]>=0.46.0
 
 # Async file operations
 aiofiles>=23.0.0
