@@ -21,7 +21,7 @@
 # ----------------------------------------------------------------------------
 
 # Progress bars and CLI utilities (not available via apt)
-tqdm>=4.65.0
+tqdm>=4.67.3
 
 # Secure credential storage (check if python3-keyring available via apt first)
 keyring>=24.0.0
