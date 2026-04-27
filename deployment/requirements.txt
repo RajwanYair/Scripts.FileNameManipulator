@@ -24,7 +24,7 @@
 tqdm>=4.65.0
 
 # Secure credential storage (check if python3-keyring available via apt first)
-keyring>=24.0.0
+keyring>=25.7.0
 
 # ----------------------------------------------------------------------------
 # Web and API Framework
