@@ -78,7 +78,7 @@ bandit>=1.7.0
 openpyxl>=3.1.0
 
 # PDF generation
-reportlab>=4.0.0
+reportlab>=4.4.10
 
 # Interactive charts
 plotly>=5.15.0
