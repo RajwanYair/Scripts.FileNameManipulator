@@ -42,7 +42,7 @@ aiofiles>=23.0.0
 # ----------------------------------------------------------------------------
 
 # JWT tokens (not available via apt)
-python-jose[cryptography]>=3.3.0
+python-jose[cryptography]>=3.5.0
 
 # Password hashing (not available via apt)
 passlib[bcrypt]>=1.7.4
